@@ -2,7 +2,7 @@
 
 <img src="assets/hero.svg" width="100%" alt="Shaurya: Math and Computing at DTU, full-stack developer, learning AI engineering" />
 
-<img src="https://skillicons.dev/icons?i=python,ts,react,nextjs,fastapi,postgres,redis,docker,solidity,git,linux&theme=dark" alt="Python, TypeScript, React, Next.js, FastAPI, PostgreSQL, Redis, Docker, Solidity, Git, Linux" />
+<img src="https://skillicons.dev/icons?i=python,ts,react,nextjs,fastapi,postgres,redis,docker,solidity,git,linux&theme=dark" alt="Python, TypeScript, React, Next.js, FastAPI, PostgreSQL, Redis, Rust, Docker, Solidity, Git, Linux" />
 
 </div>
 
